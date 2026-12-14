@@ -1,0 +1,23 @@
+
+The input automaton (5 states):
+    state | on a | on b | final
+    -----+------+------+------
+        0 | 1,3  | -    | no
+        1 | -    | 2    | no
+        2 | 2    | -    | yes
+        3 | -    | 4    | no
+        4 | 4    | -    | yes
+
+Groups after merging (3 groups from 5 states):
+    {0}
+    {1, 3}
+    {2, 4}
+
+The minimized automaton (3 states):
+    state | on a | on b | final
+    -----+------+------+------
+        0 | 1    | -    | no
+        1 | -    | 2    | no
+        2 | 2    | -    | yes
+
+Same answer on all 63 words up to length 5: True
